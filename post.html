@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Post Request - AIT Buddy</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="fas fa-user-friends"></i> AIT Buddy
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="listings.html">Listings</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="post.html">Post Request</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item" id="authNav">
+            <a class="nav-link btn-login" href="login.html">Login</a>
+          </li>
+          <li class="nav-item d-none" id="userNav">
+            <div class="dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                <i class="fas fa-user-circle"></i> <span id="userName"></span>
+              </a>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li><a class="dropdown-item" href="profile.html"><i class="fas fa-user"></i> Profile</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+              </ul>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1 class="display-4 fw-bold mb-3">Create a Listing</h1>
+      <p class="lead">Share what you're looking for with the AIT community</p>
+    </div>
+  </section>
+
+  <!-- Post Form Section -->
+  <section class="post-section py-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="card shadow-lg border-0">
+            <div class="card-body p-5">
+              <form id="postForm">
+                <div class="mb-4">
+                  <label class="form-label fw-bold">Category *</label>
+                  <select class="form-select form-select-lg" id="category" required>
+                    <option value="">Select a category</option>
+                    <option value="study">Study Partners</option>
+                    <option value="books">Books</option>
+                    <option value="projects">Projects</option>
+                    <option value="events">Events</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+
+                <div class="mb-4">
+                  <label class="form-label fw-bold">Title *</label>
+                  <input type="text" class="form-control form-control-lg" id="title" 
+                         placeholder="e.g., Looking for Data Structures study partner" required>
+                  <small class="text-muted">Be clear and descriptive</small>
+                </div>
+
+                <div class="mb-4">
+                  <label class="form-label fw-bold">Description *</label>
+                  <textarea class="form-control" id="description" rows="6" 
+                            placeholder="Provide details about what you're looking for..." required></textarea>
+                  <small class="text-muted">Include relevant details, timings, location, etc.</small>
+                </div>
+
+                <div class="row mb-4">
+                  <div class="col-md-6">
+                    <label class="form-label fw-bold">Your Name *</label>
+                    <input type="text" class="form-control" id="contactName" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label fw-bold">Contact (Email/Phone) *</label>
+                    <input type="text" class="form-control" id="contactInfo" 
+                           placeholder="email@ait.ac.in or phone number" required>
+                  </div>
+                </div>
+
+                <div class="mb-4">
+                  <label class="form-label fw-bold">Tags (Optional)</label>
+                  <input type="text" class="form-control" id="tags" 
+                         placeholder="e.g., CSE, 3rd-year, morning (comma separated)">
+                  <small class="text-muted">Add tags to help others find your listing</small>
+                </div>
+
+                <div class="alert alert-info">
+                  <i class="fas fa-info-circle me-2"></i>
+                  <strong>Note:</strong> All listings are public. Don't share sensitive personal information.
+                </div>
+
+                <div class="d-grid gap-2">
+                  <button type="submit" class="btn btn-primary btn-lg">
+                    <i class="fas fa-paper-plane me-2"></i>Post Listing
+                  </button>
+                  <a href="listings.html" class="btn btn-outline-secondary">Cancel</a>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="text-center">
+        <p class="mb-0 text-muted">
+          Made with <i class="fas fa-heart text-danger"></i> by Sameer © 2024
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Success Modal -->
+  <div class="modal fade" id="successModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-body text-center p-5">
+          <i class="fas fa-check-circle text-success fa-4x mb-3"></i>
+          <h4>Listing Posted Successfully!</h4>
+          <p class="text-muted">Your listing is now visible to the AIT community.</p>
+          <div class="mt-4">
+            <a href="listings.html" class="btn btn-primary me-2">View Listings</a>
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+  <script>
+    // Handle form submission
+    document.getElementById('postForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      createListing();
+    });
+
+    // Auto-fill name if logged in
+    window.addEventListener('DOMContentLoaded', function() {
+      const currentUser = getCurrentUser();
+      if (currentUser) {
+        document.getElementById('contactName').value = currentUser.name;
+        document.getElementById('contactInfo').value = currentUser.email;
+      }
+    });
+  </script>
+</body>
+</html>

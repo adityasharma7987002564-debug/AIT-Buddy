@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AIT Buddy - Your Campus Community Hub</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="fas fa-user-friends"></i> AIT Buddy
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="listings.html">Listings</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="post.html">Post Request</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item" id="authNav">
+            <a class="nav-link btn-login" href="login.html">Login</a>
+          </li>
+          <li class="nav-item d-none" id="userNav">
+            <div class="dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                <i class="fas fa-user-circle"></i> <span id="userName"></span>
+              </a>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li><a class="dropdown-item" href="profile.html"><i class="fas fa-user"></i> Profile</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+              </ul>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="row align-items-center min-vh-100">
+        <div class="col-lg-6 text-white">
+          <div class="hero-text">
+            <span class="badge-pill">Campus Community Platform</span>
+            <h1 class="display-3 fw-bold mb-4">
+              Your Campus <span class="gradient-text">Buddy</span> Awaits!
+            </h1>
+            <p class="lead mb-4">
+              Your one-stop platform to find study partners, trade books, collaborate on projects, 
+              and connect with fellow AITians. Join the community today!
+            </p>
+            <div class="hero-buttons">
+              <a href="listings.html" class="btn btn-primary btn-lg me-3">
+                <i class="fas fa-search me-2"></i>Browse Listings
+              </a>
+              <a href="post.html" class="btn btn-outline-light btn-lg">
+                <i class="fas fa-plus-circle me-2"></i>Post Request
+              </a>
+            </div>
+            <div class="stats-row mt-5">
+              <div class="stat-item">
+                <h3 class="counter" data-target="500">0</h3>
+                <p>Active Students</p>
+              </div>
+              <div class="stat-item">
+                <h3 class="counter" data-target="200">0</h3>
+                <p>Listings</p>
+              </div>
+              <div class="stat-item">
+                <h3 class="counter" data-target="50">0</h3>
+                <p>Study Groups</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="hero-illustration">
+            <div class="floating-card card-1">
+              <i class="fas fa-book-reader"></i>
+              <span>Study Partners</span>
+            </div>
+            <div class="floating-card card-2">
+              <i class="fas fa-book"></i>
+              <span>Book Exchange</span>
+            </div>
+            <div class="floating-card card-3">
+              <i class="fas fa-project-diagram"></i>
+              <span>Project Collab</span>
+            </div>
+            <div class="floating-card card-4">
+              <i class="fas fa-users"></i>
+              <span>Community</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features-section py-5" id="features">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-badge">What We Offer</span>
+        <h2 class="display-5 fw-bold mb-3">Everything You Need in One Place</h2>
+        <p class="text-muted">Explore the features that make AIT Buddy your go-to campus platform</p>
+      </div>
+      
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="feature-card">
+            <div class="icon-wrapper gradient-1">
+              <i class="fas fa-user-friends"></i>
+            </div>
+            <h4>Study Partners</h4>
+            <p>Find like-minded students to form study groups and ace your exams together.</p>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-3">
+          <div class="feature-card">
+            <div class="icon-wrapper gradient-2">
+              <i class="fas fa-book-open"></i>
+            </div>
+            <h4>Book Exchange</h4>
+            <p>Buy, sell, or exchange textbooks and notes with fellow students easily.</p>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-3">
+          <div class="feature-card">
+            <div class="icon-wrapper gradient-3">
+              <i class="fas fa-laptop-code"></i>
+            </div>
+            <h4>Project Help</h4>
+            <p>Collaborate on projects and find team members for your assignments.</p>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-3">
+          <div class="feature-card">
+            <div class="icon-wrapper gradient-4">
+              <i class="fas fa-comments"></i>
+            </div>
+            <h4>Community Chat</h4>
+            <p>Stay connected with the AIT community and share knowledge instantly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recent Listings -->
+  <section class="recent-listings py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-badge">Latest Posts</span>
+        <h2 class="display-5 fw-bold mb-3">Recent Listings</h2>
+        <p class="text-muted">Check out what your fellow students are looking for</p>
+      </div>
+      <div class="row g-4" id="recentListings">
+        <!-- Dynamic content loaded via JavaScript -->
+      </div>
+      <div class="text-center mt-4">
+        <a href="listings.html" class="btn btn-primary btn-lg">View All Listings</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section class="how-it-works py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-badge">Simple Process</span>
+        <h2 class="display-5 fw-bold mb-3">How It Works</h2>
+      </div>
+      
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="step-card">
+            <div class="step-number">1</div>
+            <i class="fas fa-user-plus step-icon"></i>
+            <h4>Create Account</h4>
+            <p>Sign up with your AIT email and join our growing community.</p>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="step-card">
+            <div class="step-number">2</div>
+            <i class="fas fa-search step-icon"></i>
+            <h4>Browse or Post</h4>
+            <p>Search for what you need or post your own request.</p>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="step-card">
+            <div class="step-number">3</div>
+            <i class="fas fa-handshake step-icon"></i>
+            <h4>Connect & Succeed</h4>
+            <p>Connect with students and achieve your academic goals.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container text-center text-white">
+      <h2 class="display-4 fw-bold mb-4">Ready to Get Started?</h2>
+      <p class="lead mb-4">Join hundreds of AIT students already using the platform</p>
+      <a href="login.html" class="btn btn-light btn-lg px-5">
+        Join Now <i class="fas fa-arrow-right ms-2"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <h5><i class="fas fa-user-friends me-2"></i>AIT Buddy</h5>
+          <p class="text-muted">Connecting AITians for better collaboration, learning, and community building.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+        
+        <div class="col-lg-2 col-md-6">
+          <h6>Quick Links</h6>
+          <ul class="footer-links">
+            <li><a href="listings.html">Listings</a></li>
+            <li><a href="post.html">Post Request</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-2 col-md-6">
+          <h6>Categories</h6>
+          <ul class="footer-links">
+            <li><a href="listings.html?cat=study">Study Groups</a></li>
+            <li><a href="listings.html?cat=books">Books</a></li>
+            <li><a href="listings.html?cat=projects">Projects</a></li>
+            <li><a href="listings.html?cat=events">Events</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-4">
+          <h6>Stay Updated</h6>
+          <p class="text-muted small">Get notifications about new listings and features</p>
+          <div class="newsletter">
+            <input type="email" class="form-control" placeholder="Your email" id="newsletterEmail">
+            <button class="btn btn-primary" onclick="subscribeNewsletter()">Subscribe</button>
+          </div>
+        </div>
+      </div>
+      
+      <hr class="my-4">
+      
+      <div class="text-center">
+        <p class="mb-0 text-muted">
+          Made with <i class="fas fa-heart text-danger"></i> by Sameer © 2024
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+  <script>
+    // Load recent listings on homepage
+    window.addEventListener('DOMContentLoaded', loadRecentListings);
+  </script>
+</body>
+</html>
